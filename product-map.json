@@ -9,6 +9,7 @@
    "title_en": "Server Products — Industrial",
    "side": "right",
    "color": "#2563EB",
+   "kind": "product",
    "products": [
     {
      "slug": "optifora",
@@ -29,7 +30,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "apartella",
@@ -50,7 +58,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "fispera",
@@ -71,7 +86,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "turnigate",
@@ -93,7 +115,14 @@
      "status": {
       "ios": "registered",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "proximun",
@@ -114,7 +143,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "educerra",
@@ -135,7 +171,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "codelob",
@@ -156,7 +199,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "agrowen",
@@ -177,7 +227,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "orvisign",
@@ -198,7 +255,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "keedesk",
@@ -219,7 +283,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     }
    ]
   },
@@ -229,6 +300,7 @@
    "title_en": "Server Products — Other",
    "side": "right",
    "color": "#7C3AED",
+   "kind": "product",
    "products": [
     {
      "slug": "lingachat",
@@ -251,7 +323,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "pray-assist",
@@ -269,7 +348,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "pet-in-chat",
@@ -290,7 +376,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "nikah-talk",
@@ -311,7 +404,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "habitpen",
@@ -332,7 +432,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "spiruta",
@@ -353,7 +460,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "codexfan",
@@ -374,7 +488,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "ohsehub",
@@ -395,7 +516,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "bornsaga",
@@ -410,7 +538,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     }
    ]
   },
@@ -420,6 +555,7 @@
    "title_en": "Company Products",
    "side": "right",
    "color": "#0F766E",
+   "kind": "product",
    "products": [
     {
      "slug": "egerobot",
@@ -435,7 +571,14 @@
      "status": {
       "ios": "registered",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "moberium",
@@ -451,7 +594,14 @@
      "status": {
       "ios": "registered",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     }
    ]
   },
@@ -461,6 +611,7 @@
    "title_en": "Desktop Products",
    "side": "right",
    "color": "#B45309",
+   "kind": "product",
    "products": [
     {
      "slug": "panel-kapisi",
@@ -473,7 +624,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "urmap",
@@ -486,7 +644,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "appqery",
@@ -499,7 +664,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "hastane-randevu",
@@ -512,7 +684,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "medya-bayik",
@@ -525,7 +704,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "multifarm",
@@ -538,6 +724,197 @@
      "status": {
       "ios": null,
       "android": null
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "key": "tarayici-eklentileri",
+   "title_tr": "Tarayıcı Eklentileri",
+   "title_en": "Browser Extensions",
+   "side": "right",
+   "color": "#0891B2",
+   "kind": "extension",
+   "products": [
+    {
+     "slug": "ext-fispera-gib",
+     "name": "Fispera GİB Portalları",
+     "accent": "#7C1D2E",
+     "icon": "fispera.svg",
+     "slogan": {},
+     "description": {},
+     "links": {
+      "chrome": "https://chromewebstore.google.com/detail/goepnadhaagglmnombfpjimjjpclbmnp",
+      "firefox": "https://addons.mozilla.org/firefox/addon/fispera-gib-portals/"
+     },
+     "status": {
+      "chrome": "live",
+      "firefox": "live",
+      "opera": null
+     },
+     "flags": [
+      "chrome",
+      "firefox",
+      "opera"
+     ],
+     "kind": "extension",
+     "parent": {
+      "slug": "fispera",
+      "name": "Fispera"
+     }
+    },
+    {
+     "slug": "ext-optifora-katip",
+     "name": "Optifora İSG-KATİP Köprüsü",
+     "accent": "#0E2A48",
+     "icon": "optifora.svg",
+     "slogan": {},
+     "description": {},
+     "links": {
+      "chrome": "https://chromewebstore.google.com/detail/oefdnnddiminicpfaomahdengbjmmkia",
+      "firefox": "https://addons.mozilla.org/firefox/addon/optifora-isg-katip-bridge/",
+      "edge": "https://microsoftedge.microsoft.com/addons/detail/elfpcbapaokeanbbpmomgcelnlombjpm"
+     },
+     "status": {
+      "chrome": "live",
+      "firefox": "live",
+      "edge": "live",
+      "opera": null
+     },
+     "flags": [
+      "chrome",
+      "firefox",
+      "edge",
+      "opera"
+     ],
+     "kind": "extension",
+     "parent": {
+      "slug": "optifora",
+      "name": "Optifora"
+     }
+    },
+    {
+     "slug": "ext-optifora-medula",
+     "name": "Optifora MEDULA Köprüsü",
+     "accent": "#0E2A48",
+     "icon": "optifora.svg",
+     "slogan": {},
+     "description": {},
+     "links": {
+      "firefox": "https://addons.mozilla.org/firefox/addon/optifora-medula-bridge/",
+      "edge": "https://microsoftedge.microsoft.com/addons/detail/eedihpappgjkeonpambhbjnpnjljodoa"
+     },
+     "status": {
+      "firefox": "live",
+      "edge": "live",
+      "opera": null
+     },
+     "flags": [
+      "firefox",
+      "edge",
+      "opera"
+     ],
+     "kind": "extension",
+     "parent": {
+      "slug": "optifora",
+      "name": "Optifora"
+     }
+    },
+    {
+     "slug": "ext-orvisign",
+     "name": "Orvisign",
+     "accent": "#0083E7",
+     "icon": "orvisign.svg",
+     "slogan": {},
+     "description": {},
+     "links": {
+      "chrome": "https://chromewebstore.google.com/detail/ddhncflbpobbihnofeclekmdepgleehj",
+      "edge": "https://microsoftedge.microsoft.com/addons/detail/dnbimnofkloaafdmmkkkjbmhmcidgokb"
+     },
+     "status": {
+      "chrome": "live",
+      "edge": "live",
+      "opera": null
+     },
+     "flags": [
+      "chrome",
+      "edge",
+      "opera"
+     ],
+     "kind": "extension",
+     "parent": {
+      "slug": "orvisign",
+      "name": "Orvisign"
+     }
+    }
+   ]
+  },
+  {
+   "key": "yardimci-uygulamalar",
+   "title_tr": "Yardımcı Uygulamalar",
+   "title_en": "Helper Apps",
+   "side": "right",
+   "color": "#4F46E5",
+   "kind": "helper",
+   "products": [
+    {
+     "slug": "helper-orvisign",
+     "name": "Orvisign Tarayıcı Yardımcısı",
+     "accent": "#0083E7",
+     "icon": "orvisign.svg",
+     "slogan": {},
+     "description": {},
+     "links": {
+      "mac": "https://orvisign.com/download/Orvisign-13.0.6.pkg",
+      "windows": "https://apps.microsoft.com/detail/9P7PP83ZG7DR"
+     },
+     "status": {
+      "mac": "live",
+      "windows": "live"
+     },
+     "flags": [
+      "mac",
+      "windows"
+     ],
+     "kind": "helper",
+     "parent": {
+      "slug": "orvisign",
+      "name": "Orvisign"
+     }
+    },
+    {
+     "slug": "helper-keedesk",
+     "name": "KeeDesk",
+     "accent": "#844D3E",
+     "icon": "keedesk.svg",
+     "slogan": {},
+     "description": {},
+     "links": {
+      "mac": "https://github.com/egerobot/keedesk-releases/releases/latest/download/KeeDesk.dmg",
+      "windows": "https://apps.microsoft.com/detail/9P2GW8ZSNHW7",
+      "github": "https://github.com/egerobot/keedesk-releases/releases"
+     },
+     "status": {
+      "mac": "live",
+      "windows": "live",
+      "github": "live"
+     },
+     "flags": [
+      "mac",
+      "windows",
+      "github"
+     ],
+     "kind": "helper",
+     "parent": {
+      "slug": "keedesk",
+      "name": "KeeDesk"
      }
     }
    ]
@@ -548,6 +925,7 @@
    "title_en": "Serverless Products — Industrial",
    "side": "left",
    "color": "#DC2626",
+   "kind": "product",
    "products": [
     {
      "slug": "procshield",
@@ -568,7 +946,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "auditective",
@@ -589,7 +974,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "prevenata",
@@ -610,7 +1002,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "occumetry",
@@ -631,7 +1030,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "regulide",
@@ -652,7 +1058,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "firstaidgo",
@@ -673,7 +1086,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "firemetry",
@@ -694,7 +1114,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "envometric",
@@ -715,7 +1142,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "laborcope",
@@ -736,7 +1170,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "nomentra",
@@ -759,7 +1200,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "exposens",
@@ -780,7 +1228,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "meetgenda",
@@ -803,7 +1258,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "ergosight",
@@ -824,7 +1286,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "sdsbuddy",
@@ -845,7 +1314,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "examinal",
@@ -868,7 +1344,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "pictomaker",
@@ -889,7 +1372,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "evacuo",
@@ -910,7 +1400,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "forkmatic",
@@ -933,7 +1430,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "riskorium",
@@ -954,7 +1458,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "safelector",
@@ -975,7 +1486,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "enginamatic",
@@ -998,7 +1516,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "incidentigo",
@@ -1019,7 +1544,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "emerguard",
@@ -1040,7 +1572,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "inspectura",
@@ -1061,7 +1600,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "exploscope",
@@ -1082,7 +1628,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "presurmatic",
@@ -1103,7 +1656,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "cranmatic",
@@ -1124,7 +1684,14 @@
      "status": {
       "ios": null,
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     }
    ]
   },
@@ -1134,6 +1701,7 @@
    "title_en": "Serverless Products",
    "side": "left",
    "color": "#DB2777",
+   "kind": "product",
    "products": [
     {
      "slug": "watergrind",
@@ -1155,7 +1723,14 @@
      "status": {
       "ios": "registered",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "caffeinepulse",
@@ -1178,7 +1753,14 @@
      "status": {
       "ios": "live",
       "android": "live"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "okeboard",
@@ -1199,7 +1781,14 @@
      "status": {
       "ios": "registered",
       "android": "registered"
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "pronezza",
@@ -1220,7 +1809,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "finarit",
@@ -1241,7 +1837,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "sugoza",
@@ -1262,7 +1865,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     },
     {
      "slug": "irisrest",
@@ -1283,7 +1893,14 @@
      "status": {
       "ios": null,
       "android": null
-     }
+     },
+     "flags": [
+      "ios",
+      "android",
+      "web"
+     ],
+     "kind": "product",
+     "parent": null
     }
    ]
   }

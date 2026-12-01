@@ -1,10 +1,12 @@
 # EGEROBOT Product Map · Ürün Haritası
 
 Every EGEROBOT and Moberium product on one interactive mind map — grouped by product line,
-with App Store, Google Play, website, desktop and GitHub links on each product's card.
+with App Store, Google Play, website, desktop and GitHub links on each product's card. Browser
+extensions (Chrome · Firefox · Edge · Opera) and helper apps (macOS · Windows) have their own branches.
 
 EGEROBOT ve Moberium ürünlerinin tamamı tek etkileşimli haritada — ürün hattına göre
 gruplanmış; her ürünün kartında App Store, Google Play, web sitesi, masaüstü ve GitHub bağlantıları.
+Tarayıcı eklentileri (Chrome · Firefox · Edge · Opera) ve yardımcı uygulamalar (macOS · Windows) ayrı dallarda.
 
 **Live / Canlı:** https://egerobot.github.io/product-map/
 
