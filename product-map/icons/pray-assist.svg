@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pray Assist app icon for the moberium listing.
+     Emblem ("day circle") taken verbatim from the brand kit lockup
+     (004-PA-APP/docs/06-MARKA/_brand/prayassist-2026/logo/lockup-horizontal.svg);
+     only the accent is swapped to the brand's dark-surface teal (#3EBFC2, theme/tokens.json)
+     because the mark sits on the emerald ground here. No wordmark, no slogan.
+     The previous placeholder mark is kept at arsiv-pray-assist-placeholder-2026-08-09.svg. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Pray Assist icon">
+  <rect x="0" y="0" width="1024" height="1024" rx="225" fill="#0D2E30"/>
+  <g transform="translate(202,189.6) scale(6.2)">
+    <circle cx="50" cy="50" r="45.5" fill="none" stroke="#C9A76B" stroke-width="0.6" opacity="0.32"/>
+    <path d="M50.50 12.00 A38 38 0 0 1 87.06 41.61" fill="none" stroke="#3EBFC2" stroke-width="1.6" stroke-dasharray="0.4 3.4" stroke-linecap="round" opacity="0.55"/>
+    <g fill="none" stroke="#3EBFC2" stroke-width="6" stroke-linecap="round">
+      <path d="M87.27 42.59 A38 38 0 0 1 87.45 56.44"/>
+      <path d="M38.54 86.23 A38 38 0 0 1 14.35 63.15"/>
+      <path d="M17.19 30.83 A38 38 0 0 1 26.47 20.16"/>
+      <path d="M27.26 19.55 A38 38 0 0 1 49.50 12.00"/>
+    </g>
+    <path d="M14.02 62.21 A38 38 0 0 1 16.70 31.69" fill="none" stroke="#C9A76B" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="14.02" cy="62.21" r="3.2" fill="#0D2E30"/>
+    <g stroke="#C9A76B" stroke-width="0.9" opacity="0.7">
+      <path d="M82.28 43.14 L93.04 40.85"/>
+      <path d="M82.45 56.01 L93.26 58.02"/>
+      <path d="M40.46 81.59 L37.28 92.12"/>
+      <path d="M18.89 61.02 L8.52 64.69"/>
+      <path d="M21.29 33.72 L11.72 28.30"/>
+      <path d="M29.91 23.82 L23.21 15.09"/>
+    </g>
+  </g>
+</svg>

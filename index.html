@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EGEROBOT Ürün Haritası</title>
+<meta name="description" content="EGEROBOT ve Moberium ürünlerinin tamamı tek haritada: App Store, Google Play, web ve masaüstü bağlantıları.">
+<style>
+  html,body{margin:0;height:100%;background:#F7F8FB}
+  @media (prefers-color-scheme:dark){html,body{background:#0B1020}}
+  #map{position:fixed;inset:0}
+</style>
+</head>
+<body>
+<div id="map" data-ege-product-map data-theme="auto"></div>
+<script>
+  // ?lang=en|tr ve ?theme=light|dark ile seçilebilir (AppQery ve sitelerde gömülü sayfa için)
+  (function () {
+    var q = new URLSearchParams(location.search), m = document.getElementById("map");
+    var lang = q.get("lang") || (navigator.language || "tr").slice(0, 2);
+    m.setAttribute("data-lang", lang === "tr" ? "tr" : "en");
+    document.documentElement.lang = lang === "tr" ? "tr" : "en";
+    if (q.get("theme")) m.setAttribute("data-theme", q.get("theme"));
+  })();
+</script>
+<script src="product-map.js"></script>
+</body>
+</html>

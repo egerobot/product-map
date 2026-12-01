@@ -1,0 +1,1291 @@
+{
+ "title_tr": "EGEROBOT Ürün Haritası",
+ "title_en": "EGEROBOT Product Map",
+ "measured_at": "2026-12-01",
+ "groups": [
+  {
+   "key": "sunuculu-endustriyel",
+   "title_tr": "Sunuculu Ürünler — Endüstriyel",
+   "title_en": "Server Products — Industrial",
+   "side": "right",
+   "color": "#2563EB",
+   "products": [
+    {
+     "slug": "optifora",
+     "name": "Optifora",
+     "accent": "#0E2A48",
+     "icon": "optifora.svg",
+     "slogan": {
+      "tr": "Her sektör için tek uyum portalı",
+      "en": "One compliance portal for every sector"
+     },
+     "description": {
+      "tr": "İş sağlığı ve güvenliği, mevzuat zekâsı, çevre, enerji, endüstriyel standartlar, karbon ve ESG, TPM — tek yerde.",
+      "en": "Occupational health and safety, regulatory intelligence, environment, energy, industrial standards, carbon and ESG, TPM — in one place."
+     },
+     "links": {
+      "web": "https://www.optifora.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "apartella",
+     "name": "Apartella",
+     "accent": "#006D6F",
+     "icon": "apartella.svg",
+     "slogan": {
+      "tr": "Aidat, toplantı ve gider defteri",
+      "en": "Dues, meetings and the ledger"
+     },
+     "description": {
+      "tr": "Para nereye gidiyor, kim ödemiş, geçen toplantıda tam olarak neye karar verildi ve açtığım talep ne oldu?",
+      "en": "Where is the money going, who has paid, what did the board decide at the last meeting, and what happened to my request?"
+     },
+     "links": {
+      "web": "https://www.apartella.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "fispera",
+     "name": "Fispera",
+     "accent": "#7C1D2E",
+     "icon": "fispera.svg",
+     "slogan": {
+      "tr": "Fatura, gider ve kalan nakit",
+      "en": "Invoices, expenses, what is left"
+     },
+     "description": {
+      "tr": "Bu ay ne kestim, kim hâlâ borçlu ve bu haftanın ödemeleri düştükten sonra kasada gerçekte ne kalıyor?",
+      "en": "What did I invoice this month, who still owes me, and after this week's payments how much is actually left in the till?"
+     },
+     "links": {
+      "web": "https://www.fispera.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "turnigate",
+     "name": "TurniGate",
+     "accent": "#616F8B",
+     "icon": "turnigate.svg",
+     "slogan": {
+      "tr": "Okula kim girdi, kim eksik",
+      "en": "Who came in and who is missing"
+     },
+     "description": {
+      "tr": "Saat sekizi yirmi geçe kim geldi, kim eksik, alarm çalarsa herkes nerede; üstelik okulunuzda zaten duran turnikenin sinyaliyle?",
+      "en": "At twenty past eight, who has arrived, who is missing, and where is everyone if the alarm sounds, using the turnstile you already have?"
+     },
+     "links": {
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.apptg",
+      "web": "https://www.turnigate.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "proximun",
+     "name": "Proximun",
+     "accent": "#0F4C81",
+     "icon": "proximun.svg",
+     "slogan": {
+      "tr": "Bölge, alarm ve personel devamı",
+      "en": "Zones, alerts and attendance"
+     },
+     "description": {
+      "tr": "Kim nerede, ne kadar süredir ve orada bulunmaya yetkisi var mı? Bölge ihlali, oluştuğu anda alarma döner.",
+      "en": "Who is where, for how long, and are they allowed to be there? Zone breaches become an alert the moment they happen."
+     },
+     "links": {
+      "web": "https://www.proximun.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "educerra",
+     "name": "Educerra",
+     "accent": "#0B7285",
+     "icon": "educerra.svg",
+     "slogan": {
+      "tr": "Zorunlu eğitim ve kanıt kaydı",
+      "en": "Staff training you can prove"
+     },
+     "description": {
+      "tr": "Bu kişiye mevzuat hangi eğitimi zorunlu kılıyor, eğitim gerçekten yapıldı mı ve önümüzdeki ay hangisinin süresi doluyor?",
+      "en": "Which training does the law require for this person, was it actually done, and what runs out of date next month?"
+     },
+     "links": {
+      "web": "https://www.educerra.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "codelob",
+     "name": "codelob",
+     "accent": "#0E9488",
+     "icon": "codelob.svg",
+     "slogan": {
+      "tr": "Sürümlü standart kod tabloları",
+      "en": "Standard code tables, versioned"
+     },
+     "description": {
+      "tr": "Bir sınıflamanın bu ülkede bugün hangi sürümü geçerli ve sistemimin kurulduğu sürümden bu yana neler değişti?",
+      "en": "Which version of a classification is in force in this country today, and what changed since the one my system was built on?"
+     },
+     "links": {
+      "web": "https://www.codelob.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "agrowen",
+     "name": "Agrowen",
+     "accent": "#DC5734",
+     "icon": "agrowen.svg",
+     "slogan": {
+      "tr": "Yem fabrikası yönetimi tek platformda",
+      "en": "Feed mill management on one platform"
+     },
+     "description": {
+      "tr": "Hammadde kabulünden sevkiyata kadar hangi parti hangi formüle girdi, hangi siloda duruyor, laboratuvar ne ölçtü; hepsi aynı kayıtta.",
+      "en": "From raw material intake to dispatch: which lot went into which formula, which silo it sits in and what the lab measured, all on the same record."
+     },
+     "links": {
+      "web": "https://www.agrowen.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "orvisign",
+     "name": "Orvisign",
+     "accent": "#0083E7",
+     "icon": "orvisign.svg",
+     "slogan": {
+      "tr": "E-imza kartınızla her siteden imzalayın",
+      "en": "Sign with your e-signature card, from any website"
+     },
+     "description": {
+      "tr": "PDF, XML ve her dosyayı nitelikli sertifikanızla ya da mobil imzayla imzalayın, Medula ve site isteklerini yanıtlayın, imzalı belgeyi doğrulayın; anahtar kartınızda kalır.",
+      "en": "Sign PDF, XML and any file with your qualified certificate or mobile signature, answer Medula and site requests, and verify signed documents; the key stays on your card."
+     },
+     "links": {
+      "web": "https://orvisign.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "keedesk",
+     "name": "KeeDesk",
+     "accent": "#844D3E",
+     "icon": "keedesk.svg",
+     "slogan": {
+      "tr": "Bilgisayarlarınız her yerden, uçtan uca şifreli",
+      "en": "Your computers, from anywhere, end-to-end encrypted"
+     },
+     "description": {
+      "tr": "Kendi bilgisayarlarınıza ya da sahibinin izin verdiği bir bilgisayara uzaktan erişim. Mac ve Windows doğrudan bağlanır, aradaki her şey şifrelenir ve oturum yalnız ekranın başındaki kişi evet derse başlar.",
+      "en": "Remote access to your own computers, or to one whose owner lets you in. Mac and Windows connect directly, everything between them is encrypted, and a session starts only when the person at the screen says yes."
+     },
+     "links": {
+      "web": "https://keedesk.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    }
+   ]
+  },
+  {
+   "key": "sunuculu-diger",
+   "title_tr": "Sunuculu Ürünler — Diğer",
+   "title_en": "Server Products — Other",
+   "side": "right",
+   "color": "#7C3AED",
+   "products": [
+    {
+     "slug": "lingachat",
+     "name": "Linga Chat",
+     "accent": "#0ea5e9",
+     "icon": "lingachat.svg",
+     "slogan": {
+      "tr": "41 dilde eşleşin, konuşun, öğrenin.",
+      "en": "Match, talk, learn — in 41 languages."
+     },
+     "description": {
+      "tr": "Dil değişimini gerçek sosyal hayata bağlayan premium platform: eşleşin, konuşun, öğrenin.",
+      "en": "The premium platform that connects language exchange to real social life: match, talk, learn."
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/linga-chat/id6785977344",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.applc",
+      "web": "https://www.lingachat.com/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "pray-assist",
+     "name": "Pray Assist",
+     "accent": "#1E8E92",
+     "icon": "pray-assist.svg",
+     "slogan": {
+      "tr": "Vaktinde, hiç araya girmeden.",
+      "en": "On time, never in the way."
+     },
+     "description": {},
+     "links": {
+      "web": "https://www.prayassist.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "pet-in-chat",
+     "name": "Pet in Chat",
+     "accent": "#FF5C39",
+     "icon": "pet-in-chat.svg",
+     "slogan": {
+      "tr": "Hayvan sahiplerinin sosyal akışı",
+      "en": "A social feed for animal people"
+     },
+     "description": {
+      "tr": "Hayvanı olan insanlar için sosyal uygulama: her hayvana kendi profili, açılmaya değer bir akış, türe göre gruplar ve yakınınızdaki sahipler.",
+      "en": "A social app for people with animals: a profile for each pet, a feed worth opening, groups by species and owners nearby."
+     },
+     "links": {
+      "web": "https://www.petinchat.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "nikah-talk",
+     "name": "Nikah Talk",
+     "accent": "#0FB5A6",
+     "icon": "nikah-talk.svg",
+     "slogan": {
+      "tr": "Evlilik, helal yoldan.",
+      "en": "Marriage, the halal way."
+     },
+     "description": {
+      "tr": "Ciddi ve inanç odaklı bir evlilik yolu arayan Müslümanlar için saygılı bir eşleştirme uygulaması.",
+      "en": "A respectful matchmaking app for Muslims seeking a serious, faith-centered path to marriage."
+     },
+     "links": {
+      "web": "https://www.nikahtalk.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "habitpen",
+     "name": "Habit Pen",
+     "accent": "#5B2CD9",
+     "icon": "habitpen.svg",
+     "slogan": {
+      "tr": "Seri, hatırlatma ve rutin",
+      "en": "Streaks, reminders and routine"
+     },
+     "description": {
+      "tr": "Günde bir kez işaretleyin, seriyi kırmayın, gerçekten yaptığınız günler için jeton kazanın.",
+      "en": "Mark it once a day, keep the streak alive, and earn tokens for the days you actually showed up."
+     },
+     "links": {
+      "web": "https://www.habitpen.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "spiruta",
+     "name": "Spiruta",
+     "accent": "#8E2F63",
+     "icon": "spiruta.svg",
+     "slogan": {
+      "tr": "Doğum haritası, tarot ve fincan",
+      "en": "Birth chart, tarot and the cup"
+     },
+     "description": {
+      "tr": "Haritam gerçekte ne söylüyor, bu üç kart birlikte ne anlama geliyor ve dün gece gördüğüm rüya neydi?",
+      "en": "What does my chart actually say, what do these three cards mean together, and what was that dream last night about?"
+     },
+     "links": {
+      "web": "https://www.spiruta.com/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "codexfan",
+     "name": "CodexFan",
+     "accent": "#0B5C8C",
+     "icon": "codexfan.svg",
+     "slogan": {
+      "tr": "Yazarın hayran kitlesini kurduğu yer",
+      "en": "Where authors build their fan base"
+     },
+     "description": {
+      "tr": "Okurlarımı iki kitap arasında nasıl yanımda tutar, onlara tek dokunuşla ulaşır ve daha fazlasını isteyenlerden nasıl kazanırım?",
+      "en": "How do I keep my readers close between books, reach them in one tap and earn from the ones who want more?"
+     },
+     "links": {
+      "web": "https://www.codexfan.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "ohsehub",
+     "name": "OhseHub",
+     "accent": "#B61D36",
+     "icon": "ohsehub.svg",
+     "slogan": {
+      "tr": "İş sağlığı ve güvenliğinin profesyonel ağı",
+      "en": "The professional network for OHS"
+     },
+     "description": {
+      "tr": "İş güvenliği uzmanları, iş yeri hekimleri ve İSG firmaları bilgi paylaşır, meslektaşına sorar, iş bulur ve doğrulanmış sertifikasını gösterir.",
+      "en": "Where occupational safety specialists, workplace physicians and OHS firms share knowledge, ask colleagues, find jobs and show a verified certificate."
+     },
+     "links": {
+      "web": "https://www.ohsehub.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "bornsaga",
+     "name": "BornSaga",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {
+      "web": "https://www.bornsaga.com/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    }
+   ]
+  },
+  {
+   "key": "sirket",
+   "title_tr": "Şirket Ürünleri",
+   "title_en": "Company Products",
+   "side": "right",
+   "color": "#0F766E",
+   "products": [
+    {
+     "slug": "egerobot",
+     "name": "EGEROBOT",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {
+      "web": "https://www.egerobot.com/",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.appeg"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "moberium",
+     "name": "Moberium",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {
+      "web": "https://www.moberium.com/",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.appmb"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "live"
+     }
+    }
+   ]
+  },
+  {
+   "key": "masaustu",
+   "title_tr": "Masaüstü Ürünleri",
+   "title_en": "Desktop Products",
+   "side": "right",
+   "color": "#B45309",
+   "products": [
+    {
+     "slug": "panel-kapisi",
+     "name": "Panel Kapısı",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {},
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "urmap",
+     "name": "Urmap",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {},
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "appqery",
+     "name": "AppQery",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {},
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "hastane-randevu",
+     "name": "Hastane Randevu",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {},
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "medya-bayik",
+     "name": "Medya Bayık",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {},
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "multifarm",
+     "name": "MultiFarm",
+     "accent": null,
+     "icon": null,
+     "slogan": {},
+     "description": {},
+     "links": {},
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    }
+   ]
+  },
+  {
+   "key": "sunucusuz-endustriyel",
+   "title_tr": "Sunucusuz Ürünler — Endüstriyel",
+   "title_en": "Serverless Products — Industrial",
+   "side": "left",
+   "color": "#DC2626",
+   "products": [
+    {
+     "slug": "procshield",
+     "name": "Procshield",
+     "accent": "#1B2024",
+     "icon": "procshield.svg",
+     "slogan": {
+      "tr": "HAZOP, LOPA ve değişiklik yönetimi",
+      "en": "HAZOP, LOPA and change control"
+     },
+     "description": {
+      "tr": "Bu prosesin hangi sapması büyük kazaya yol açar, onu hangi koruma katmanı tutuyor ve o katman hâlâ sağlam mı?",
+      "en": "Which deviation in this process can cause a major accident, which protection layer holds it, and is that layer still sound?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/procshield/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "auditective",
+     "name": "Auditective",
+     "accent": "#2B3150",
+     "icon": "auditective.svg",
+     "slogan": {
+      "tr": "Saha denetimi, bulgu ve imzalı rapor",
+      "en": "Site audits, findings, signed reports"
+     },
+     "description": {
+      "tr": "Hangi bulgu hâlâ açık, kimin üzerinde ve ne zamana kadar; imzaladığınız raporun değişmediği hâlâ gösterilebilir mi?",
+      "en": "Which finding is still open, who owns it and by when, and can the report you signed still be shown to be unaltered?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/auditective/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "prevenata",
+     "name": "Prevenata",
+     "accent": "#002635",
+     "icon": "prevenata.svg",
+     "slogan": {
+      "tr": "Görevlendirme, kadro ve sözleşme",
+      "en": "Assignments, staff and contracts"
+     },
+     "description": {
+      "tr": "Kadromdan kim bu işletmeye gidebilir, bu ay kaç dakika hizmet borçluyuz ve sıradaki sözleşme ne zaman bitiyor?",
+      "en": "Who on my staff may go to this workplace, how many minutes is it owed this month, and whose contract ends next?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/prevenata/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "occumetry",
+     "name": "Occumetry",
+     "accent": "#409BBE",
+     "icon": "occumetry.svg",
+     "slogan": {
+      "tr": "İş yerinde sağlık gözetimi",
+      "en": "Health surveillance at work"
+     },
+     "description": {
+      "tr": "Bu iş yerinde kimin sağlığı, hangi etkene karşı, ne zamana kadar gözetilecek ve bu gözetim gerçekten yapıldı mı?",
+      "en": "Whose health at this workplace is due a check, against which exposure and by when, and was it actually done?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/occumetry/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "regulide",
+     "name": "Regulide",
+     "accent": "#A35F00",
+     "icon": "regulide.svg",
+     "slogan": {
+      "tr": "KVKK ve GDPR yükümlülükleri takipte",
+      "en": "KVKK and GDPR duties, kept on track"
+     },
+     "description": {
+      "tr": "Şirketim VERBİS'e kayıt olmak zorunda mı, hangi aydınlatma metni, başvuru süresi ya da ihlal sayacı hâlâ açık?",
+      "en": "Does my company have to register with VERBİS, and which notice, request deadline or breach clock is still open?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/regulide/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "firstaidgo",
+     "name": "FirstAidGo",
+     "accent": "#C62828",
+     "icon": "firstaidgo.svg",
+     "slogan": {
+      "tr": "Evde ve iş yerinde acil adımlar",
+      "en": "Emergency steps, at home and at work"
+     },
+     "description": {
+      "tr": "Biri yere yığıldı ya da eli makineye sıkıştı: önce ne yaparsınız, yardım gelene kadar neyi yapmamanız gerekir?",
+      "en": "Someone has collapsed, or a hand is caught in a machine: what do you do first, and what must you not do until help arrives?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/firstaidgo/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "firemetry",
+     "name": "Firemetry",
+     "accent": "#D71920",
+     "icon": "firemetry.svg",
+     "slogan": {
+      "tr": "Kurum itfaiyesinin kayıt defteri",
+      "en": "In-house fire brigade record book"
+     },
+     "description": {
+      "tr": "Ekip ihbara kaç dakikada vardı, kim hâlâ sayılmadı, hangi söndürücünün ya da solunum setinin test tarihi geçti?",
+      "en": "When did the crew reach the alarm, who is still uncounted, and which extinguisher or breathing set is past its test date?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/firemetry/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "envometric",
+     "name": "Envometric",
+     "accent": "#0E3A53",
+     "icon": "envometric.svg",
+     "slogan": {
+      "tr": "Atık, emisyon ve izin takibi",
+      "en": "Waste, emissions and permits"
+     },
+     "description": {
+      "tr": "Hangi atığın depolama süresi doldu, bu baca sonucu referans oksijene göre sınırın altında mı, iznin bitiş tarihi ne zaman?",
+      "en": "Which waste has sat past its storage limit, is this stack result within the limit at reference oxygen, and when does the permit expire?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/envometric/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "laborcope",
+     "name": "Laborcope",
+     "accent": "#5E72AB",
+     "icon": "laborcope.svg",
+     "slogan": {
+      "tr": "Kontrol listesi, ceza ve mühürlü tutanak",
+      "en": "Checklist, fines and a sealed minute"
+     },
+     "description": {
+      "tr": "Bu iş yeri hangi kontrol maddelerini getiriyor, hangi ihtarların süresi doldu, 2026 tablolarına göre ceza ne olabilir?",
+      "en": "Which check items does this workplace bring, which warnings are past their deadline, and what could the fine be under the 2026 tables?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/laborcope/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "nomentra",
+     "name": "Nomentra",
+     "accent": "#8F4D00",
+     "icon": "nomentra.svg",
+     "slogan": {
+      "tr": "UN numarası, etiket ve muafiyet",
+      "en": "UN number, labels and exemption"
+     },
+     "description": {
+      "tr": "Bu bidondaki madde hangi UN numarası, hangi sınıf ve etiketleri taşıyor, yükün tamamı 1.1.3.6 sınırının altında kalıyor mu?",
+      "en": "Which UN number is this drum, what class and labels does it carry, and does the whole load stay under the 1.1.3.6 limit?"
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/nomentra-adr-dangerous-goods/id6821730016",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.nomentra",
+      "web": "https://moberium.com/apps/nomentra/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "exposens",
+     "name": "Exposens",
+     "accent": "#292B2D",
+     "icon": "exposens.svg",
+     "slogan": {
+      "tr": "Vardiya boyunca maruz kalma",
+      "en": "Exposure across the whole shift"
+     },
+     "description": {
+      "tr": "Bu çalışan sekiz saatte gerçekte ne kadar maruz kaldı ve bu değerin ne kadarının düşmesi gerekiyor?",
+      "en": "What was this worker actually exposed to over eight hours, and how much of that value has to come off?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/exposens/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "meetgenda",
+     "name": "Meetgenda",
+     "accent": "#2B4468",
+     "icon": "meetgenda.svg",
+     "slogan": {
+      "tr": "Gerçekten kapanan kararlar",
+      "en": "Decisions that actually close"
+     },
+     "description": {
+      "tr": "Bu kurul ne zaman toplandı, kim vardı, ne karar aldı — ve o karar kapandı mı?",
+      "en": "When did this board meet, who was there, what did it decide — and did that decision ever close?"
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/meetgenda-meeting-minutes/id6814776814",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.meetgenda",
+      "web": "https://moberium.com/apps/meetgenda/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "ergosight",
+     "name": "ergosight",
+     "accent": "#555458",
+     "icon": "ergosight.svg",
+     "slogan": {
+      "tr": "Kas-iskelet yükü, puanıyla",
+      "en": "Musculoskeletal load, scored"
+     },
+     "description": {
+      "tr": "Bu görev bu duruşta, bu ağırlıkta ve bu tekrarla ne kadar yük demek ve iyileştirmeden sonra gerçekte ne değişti?",
+      "en": "How heavy is this task in this posture, at this weight and this repetition — and what actually changed after the fix?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/ergosight/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "sdsbuddy",
+     "name": "SDSBuddy",
+     "accent": "#2F4858",
+     "icon": "sdsbuddy.svg",
+     "slogan": {
+      "tr": "On altı bölüm, sırası bozulmadan",
+      "en": "Sixteen sections, in order"
+     },
+     "description": {
+      "tr": "Bu karışımın on altı bölümlük güvenlik bilgi formunu kim dolduracak ve bu kimyasallardan hangileri yan yana duramaz?",
+      "en": "Who is going to write the sixteen-section safety data sheet for this mixture, and which of these chemicals must not stand side by side?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/sdsbuddy/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "examinal",
+     "name": "Examinal",
+     "accent": "#10787F",
+     "icon": "examinal.svg",
+     "slogan": {
+      "tr": "Muayenenin baştan sona kaydı",
+      "en": "The whole visit, not a line"
+     },
+     "description": {
+      "tr": "Bu hastayı en son ne zaman gördüm, o gün ne yazdım ve hangi tetkiğin sonucunu hâlâ bekliyorum?",
+      "en": "When did I last see this patient, what did I write that day, and whose test result am I still waiting for?"
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/examinal-clinical-exam-notes/id6813193318",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.examinal",
+      "web": "https://moberium.com/apps/examinal/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "pictomaker",
+     "name": "Pictomaker",
+     "accent": "#7E93A8",
+     "icon": "pictomaker.svg",
+     "slogan": {
+      "tr": "Dayanağı yazan güvenlik levhası",
+      "en": "Safety signs with their article"
+     },
+     "description": {
+      "tr": "Bu iş için hangi levhayı asmam gerekiyor, o gerekliliğin mevzuattaki maddesi hangisi ve levhayı kim çizecek?",
+      "en": "Which sign does this job actually require, where in the regulation does that requirement sit, and who is going to draw the plate?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/pictomaker/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "evacuo",
+     "name": "Evacuo",
+     "accent": "#12874A",
+     "icon": "evacuo.svg",
+     "slogan": {
+      "tr": "Standarda oturan kaçış planı",
+      "en": "Escape plans drawn to standard"
+     },
+     "description": {
+      "tr": "Bu binanın tahliye krokisini kim çizecek, hangi standarda göre çizecek ve çizilen kroki denetimde ayakta kalacak mı?",
+      "en": "Who is going to draw the escape plan for this building, to which standard, and will the sheet hold up in an inspection?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/evacuo/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "forkmatic",
+     "name": "Forkmatic",
+     "accent": "#EA580C",
+     "icon": "forkmatic.png",
+     "slogan": {
+      "tr": "Forklift rehberi ve takip defteri",
+      "en": "Forklift guide and fleet log"
+     },
+     "description": {
+      "tr": "Hangi aracın kontrolü gecikti, bugünün vardiya kontrolünü kim yaptı, bu makine bu yükü bu mesafede kaldırır mı?",
+      "en": "Which truck's inspection has slipped, who did today's pre-start check, and will this machine lift this load at this reach?"
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/forkmatic-forklift-safety/id6814775497",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.forkmatic",
+      "web": "https://moberium.com/apps/forkmatic/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "riskorium",
+     "name": "Riskorium",
+     "accent": "#40333F",
+     "icon": "riskorium.svg",
+     "slogan": {
+      "tr": "Savunulabilir bir risk puanı",
+      "en": "Risk scores you can defend"
+     },
+     "description": {
+      "tr": "Bu tehlikeye hangi yöntem uyar, önlemler girdikten sonra puandan ne kalır ve o sayının altına kim imza atıyor?",
+      "en": "Which method fits this hazard, what is left of the score once the controls are in, and who put their name under the number?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/riskorium/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "safelector",
+     "name": "Safelector",
+     "accent": "#0F1203",
+     "icon": "safelector.svg",
+     "slogan": {
+      "tr": "Koruyucu donanım ve standart",
+      "en": "Safety gear guide and standards"
+     },
+     "description": {
+      "tr": "Her işin başındaki soruya cevap: bu tehlikede hangi koruyucu donanım, hangi standarda göre?",
+      "en": "Answer the question that starts every job: which protective equipment, to which standard, for this exact hazard?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/safelector/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "enginamatic",
+     "name": "Enginamatic",
+     "accent": "#0A6CFF",
+     "icon": "enginamatic.png",
+     "slogan": {
+      "tr": "Mühendislik formül ve birimleri",
+      "en": "Engineering formulas and units"
+     },
+     "description": {
+      "tr": "Bu konveyörün motoru kaç kW, bu mil kaç mm? Mühendisin gün içinde elle yaptığı 203 hesap, ağsız.",
+      "en": "How many kW for this conveyor, how many mm for this shaft? 203 calculations an engineer does by hand, offline."
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/enginamatic-mechanical-calc/id6806188820",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.enginamatic",
+      "web": "https://moberium.com/apps/enginamatic/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "incidentigo",
+     "name": "Incidentigo",
+     "accent": "#9A6A34",
+     "icon": "incidentigo.png",
+     "slogan": {
+      "tr": "Olay ve ramak kala defteri",
+      "en": "Incident and near miss log"
+     },
+     "description": {
+      "tr": "Bugün sahada ne oldu, kim ne yapacak ve o iş gerçekten kapandı mı? İş güvenliği uzmanının kendi olay defteri.",
+      "en": "What happened on site today, who is to do something about it, and has that action really been closed? The safety officer's own book."
+     },
+     "links": {
+      "web": "https://moberium.com/apps/incidentigo/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "emerguard",
+     "name": "Emerguard",
+     "accent": "#45505A",
+     "icon": "emerguard.svg",
+     "slogan": {
+      "tr": "Güncel kalan acil durum planı",
+      "en": "Emergency plan that stays current"
+     },
+     "description": {
+      "tr": "Son tatbikat ne zaman yapıldı, hangi ekip kişi eksiği taşıyor ve kimin ilk yardım belgesinin süresi geçen ay doldu?",
+      "en": "When was the last drill, which response team is short of people, and whose first-aid certificate expired last month?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/emerguard/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "inspectura",
+     "name": "Inspectura",
+     "accent": "#1E3A66",
+     "icon": "inspectura.svg",
+     "slogan": {
+      "tr": "Periyodik kontrol ve muayene",
+      "en": "Periodic inspection and reports"
+     },
+     "description": {
+      "tr": "Bu hafta hangi makinenin kontrolü var, geçen ayın imzalı raporu nerede? Yetkili kontrolörün kendi muayene defteri.",
+      "en": "Whose machine is due this week, and where is the signed report for the last one? The authorised inspector's own inspection book."
+     },
+     "links": {
+      "web": "https://moberium.com/apps/inspectura/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "exploscope",
+     "name": "Exploscope",
+     "accent": "#33383D",
+     "icon": "exploscope.png",
+     "slogan": {
+      "tr": "Patlama dokümanı ve izinler",
+      "en": "Explosion doc and work permits"
+     },
+     "description": {
+      "tr": "Patlamadan Korunma Dokümanımda ne eksik, bugün kime ateşli çalışma izni verdim ve o izin kapatıldı mı?",
+      "en": "What is still missing from my explosion protection document, and who holds a hot work permit right now?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/exploscope/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "presurmatic",
+     "name": "Presurmatic",
+     "accent": "#FCBE00",
+     "icon": "presurmatic.svg",
+     "slogan": {
+      "tr": "Basınçlı ekipman ve filo defteri",
+      "en": "Pressure equipment and fleet log"
+     },
+     "description": {
+      "tr": "Hangi kazanın, hava tankının ya da tüpün periyodik kontrolü yaklaştı, bugünkü kontrolünü kim yaptı?",
+      "en": "Which boiler, air receiver or gas cylinder is due for its periodic inspection, and who did today's check on it?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/presurmatic/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "cranmatic",
+     "name": "Cranmatic",
+     "accent": "#A60A00",
+     "icon": "cranmatic.svg",
+     "slogan": {
+      "tr": "Vinç rehberi, kaldırma ve filo defteri",
+      "en": "Crane guide, lift card and fleet log"
+     },
+     "description": {
+      "tr": "Bu vinç bu yükü bu yarıçapta, bu sapanla ve bu rüzgârda kaldırır mı, hangi vincin muayenesi gecikti?",
+      "en": "Will this crane lift this load at this radius, with these slings and in this wind, and which crane's inspection has slipped?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/cranmatic/"
+     },
+     "status": {
+      "ios": null,
+      "android": "registered"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sunucusuz",
+   "title_tr": "Sunucusuz Ürünler",
+   "title_en": "Serverless Products",
+   "side": "left",
+   "color": "#DB2777",
+   "products": [
+    {
+     "slug": "watergrind",
+     "name": "Water Grind",
+     "accent": "#0B7FA8",
+     "icon": "watergrind.png",
+     "slogan": {
+      "tr": "Güne göre değişen su hedefi",
+      "en": "A water target that follows your day"
+     },
+     "description": {
+      "tr": "Water Grind bugün ne kadar suya ihtiyacınız olduğunu hesaplar ve hesabını gösterir — günün sıcağı, rakımı ve hareketi ayrı ayrı satırlarda, cihazınızda, hesap açmadan.",
+      "en": "Water Grind works out how much water you need today and shows its work — the day's heat, altitude and movement each get their own line, on your device, without an account."
+     },
+     "links": {
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.watergrind",
+      "web": "https://moberium.com/apps/watergrind/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "caffeinepulse",
+     "name": "Caffeine Pulse",
+     "accent": "#C2410C",
+     "icon": "caffeinepulse.png",
+     "slogan": {
+      "tr": "Kahve, uyku ve enerji takibi",
+      "en": "Track intake, sleep and energy"
+     },
+     "description": {
+      "tr": "Kaç fincan değil — şu an vücudunuzda ne kadar kafein var ve bu akşamki fincan uykunuza ne yapacak.",
+      "en": "Not how many cups — how much caffeine is still in you right now, and what tonight's cup will do to your sleep."
+     },
+     "links": {
+      "ios": "https://apps.apple.com/us/app/caffeine-pulse-coffee-log/id6804996053",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.caffeinepulse",
+      "web": "https://moberium.com/apps/caffeinepulse/"
+     },
+     "status": {
+      "ios": "live",
+      "android": "live"
+     }
+    },
+    {
+     "slug": "okeboard",
+     "name": "Okeboard",
+     "accent": "#0F4C5C",
+     "icon": "okeboard.svg",
+     "slogan": {
+      "tr": "Okey masasının skor kâğıdı",
+      "en": "The score sheet for the okey table"
+     },
+     "description": {
+      "tr": "Bu elden sonra kim önde, öndeki bitişe ne kadar uzak, bu masada en çok kim kazanıyor?",
+      "en": "Who is ahead after this hand, how far is the leader from the finish, and who has won most often at this table?"
+     },
+     "links": {
+      "web": "https://moberium.com/apps/okeboard/"
+     },
+     "status": {
+      "ios": "registered",
+      "android": "registered"
+     }
+    },
+    {
+     "slug": "pronezza",
+     "name": "Pronezza",
+     "accent": "#B45309",
+     "icon": "pronezza.svg",
+     "slogan": {
+      "tr": "Öğün öğün sayılan protein",
+      "en": "Protein counted meal by meal"
+     },
+     "description": {
+      "tr": "Pronezza yediğiniz proteini sayar ve bunun ne kadarını vücudunuzun gerçekten kullanabildiğini gösterir — öğün öğün, cihazınızda, hesap açmadan.",
+      "en": "Pronezza counts the protein you eat and shows how much of it your body can actually use — meal by meal, on your device, without an account."
+     },
+     "links": {
+      "web": "https://moberium.com/apps/pronezza/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "finarit",
+     "name": "Finarit",
+     "accent": "#0E7A5F",
+     "icon": "finarit.png",
+     "slogan": {
+      "tr": "Sigarasız günler, biriken para",
+      "en": "Days smoke-free, money saved"
+     },
+     "description": {
+      "tr": "Son sigaranızın saatinden başlayan tek sayaç: günler, içilmeyen sigara, kalan para ve iyileşme çizelgesinde bulunduğunuz nokta.",
+      "en": "One counter from the hour of your last cigarette: days, cigarettes not smoked, money kept, and where you stand on the recovery timeline."
+     },
+     "links": {
+      "web": "https://moberium.com/apps/finarit/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "sugoza",
+     "name": "Sugoza",
+     "accent": "#A61E5D",
+     "icon": "sugoza.png",
+     "slogan": {
+      "tr": "Serbest şekeri doğru sayar",
+      "en": "Free sugar, counted properly"
+     },
+     "description": {
+      "tr": "Elmadaki şeker ile bisküvideki şeker aynı değildir. Sugoza ikisini ayrı sayar, size kendi bedeninizden çıkan bir günlük sınır verir ve hesabın her adımını gösterir.",
+      "en": "The sugar in an apple is not the sugar in a biscuit. Sugoza counts the two apart, gives you a daily limit built from your own body, and shows every step of the sum."
+     },
+     "links": {
+      "web": "https://moberium.com/apps/sugoza/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    },
+    {
+     "slug": "irisrest",
+     "name": "IrisRest",
+     "accent": "#383AA0",
+     "icon": "irisrest.png",
+     "slogan": {
+      "tr": "Ekran başında 20-20-20 göz molası",
+      "en": "20-20-20 eye breaks at the screen"
+     },
+     "description": {
+      "tr": "Ekrandan en son ne zaman uzağa baktınız? Halka yirmi dakikayı sayar, ardından yirmi saniyelik mola size bir göz hareketi gösterir.",
+      "en": "When did you last look away from the screen? A ring counts twenty minutes, then a twenty-second break shows you one eye movement."
+     },
+     "links": {
+      "web": "https://moberium.com/apps/irisrest/"
+     },
+     "status": {
+      "ios": null,
+      "android": null
+     }
+    }
+   ]
+  }
+ ]
+}
