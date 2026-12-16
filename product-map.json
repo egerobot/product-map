@@ -1,7 +1,7 @@
 {
  "title_tr": "EGEROBOT Ürün Haritası",
  "title_en": "EGEROBOT Product Map",
- "measured_at": "2026-12-01",
+ "measured_at": "2026-12-16",
  "groups": [
   {
    "key": "sunuculu-endustriyel",
@@ -13,6 +13,7 @@
    "products": [
     {
      "slug": "optifora",
+     "bundle": "com.egerobot.appop",
      "name": "Optifora",
      "accent": "#0E2A48",
      "icon": "optifora.svg",
@@ -41,6 +42,7 @@
     },
     {
      "slug": "apartella",
+     "bundle": "com.egerobot.appap",
      "name": "Apartella",
      "accent": "#006D6F",
      "icon": "apartella.svg",
@@ -53,11 +55,12 @@
       "en": "Where is the money going, who has paid, what did the board decide at the last meeting, and what happened to my request?"
      },
      "links": {
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.appap",
       "web": "https://www.apartella.com/"
      },
      "status": {
       "ios": "registered",
-      "android": "registered"
+      "android": "live"
      },
      "flags": [
       "ios",
@@ -69,6 +72,7 @@
     },
     {
      "slug": "fispera",
+     "bundle": "com.egerobot.appfs",
      "name": "Fispera",
      "accent": "#7C1D2E",
      "icon": "fispera.svg",
@@ -97,6 +101,7 @@
     },
     {
      "slug": "turnigate",
+     "bundle": "com.egerobot.apptg",
      "name": "TurniGate",
      "accent": "#616F8B",
      "icon": "turnigate.svg",
@@ -126,6 +131,7 @@
     },
     {
      "slug": "proximun",
+     "bundle": "com.egerobot.apppr",
      "name": "Proximun",
      "accent": "#0F4C81",
      "icon": "proximun.svg",
@@ -154,6 +160,7 @@
     },
     {
      "slug": "educerra",
+     "bundle": "com.egerobot.apped",
      "name": "Educerra",
      "accent": "#0B7285",
      "icon": "educerra.svg",
@@ -182,6 +189,7 @@
     },
     {
      "slug": "codelob",
+     "bundle": "com.egerobot.appcd",
      "name": "codelob",
      "accent": "#0E9488",
      "icon": "codelob.svg",
@@ -210,6 +218,7 @@
     },
     {
      "slug": "agrowen",
+     "bundle": "com.egerobot.appag",
      "name": "Agrowen",
      "accent": "#DC5734",
      "icon": "agrowen.svg",
@@ -238,6 +247,7 @@
     },
     {
      "slug": "orvisign",
+     "bundle": "com.egerobot.appor",
      "name": "Orvisign",
      "accent": "#0083E7",
      "icon": "orvisign.svg",
@@ -253,7 +263,7 @@
       "web": "https://orvisign.com/"
      },
      "status": {
-      "ios": null,
+      "ios": "registered",
       "android": null
      },
      "flags": [
@@ -266,6 +276,7 @@
     },
     {
      "slug": "keedesk",
+     "bundle": "com.egerobot.appkd",
      "name": "KeeDesk",
      "accent": "#844D3E",
      "icon": "keedesk.svg",
@@ -278,11 +289,13 @@
       "en": "Remote access to your own computers, or to one whose owner lets you in. Mac and Windows connect directly, everything between them is encrypted, and a session starts only when the person at the screen says yes."
      },
      "links": {
+      "ios": "https://apps.apple.com/us/app/keedesk/id6839388966",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.appkd",
       "web": "https://keedesk.com/"
      },
      "status": {
-      "ios": null,
-      "android": null
+      "ios": "live",
+      "android": "live"
      },
      "flags": [
       "ios",
@@ -304,6 +317,7 @@
    "products": [
     {
      "slug": "lingachat",
+     "bundle": "com.egerobot.applc",
      "name": "Linga Chat",
      "accent": "#0ea5e9",
      "icon": "lingachat.svg",
@@ -334,6 +348,7 @@
     },
     {
      "slug": "pray-assist",
+     "bundle": "com.egerobot.apppa",
      "name": "Pray Assist",
      "accent": "#1E8E92",
      "icon": "pray-assist.svg",
@@ -359,6 +374,7 @@
     },
     {
      "slug": "pet-in-chat",
+     "bundle": "com.egerobot.apppc",
      "name": "Pet in Chat",
      "accent": "#FF5C39",
      "icon": "pet-in-chat.svg",
@@ -387,6 +403,7 @@
     },
     {
      "slug": "nikah-talk",
+     "bundle": "com.egerobot.appnt",
      "name": "Nikah Talk",
      "accent": "#0FB5A6",
      "icon": "nikah-talk.svg",
@@ -415,6 +432,7 @@
     },
     {
      "slug": "habitpen",
+     "bundle": "com.egerobot.apphp",
      "name": "Habit Pen",
      "accent": "#5B2CD9",
      "icon": "habitpen.svg",
@@ -443,6 +461,7 @@
     },
     {
      "slug": "spiruta",
+     "bundle": "com.egerobot.appsp",
      "name": "Spiruta",
      "accent": "#8E2F63",
      "icon": "spiruta.svg",
@@ -471,6 +490,7 @@
     },
     {
      "slug": "codexfan",
+     "bundle": "com.egerobot.appcx",
      "name": "CodexFan",
      "accent": "#0B5C8C",
      "icon": "codexfan.svg",
@@ -499,6 +519,7 @@
     },
     {
      "slug": "ohsehub",
+     "bundle": "com.egerobot.appoh",
      "name": "OhseHub",
      "accent": "#B61D36",
      "icon": "ohsehub.svg",
@@ -527,6 +548,7 @@
     },
     {
      "slug": "bornsaga",
+     "bundle": "com.egerobot.appbs",
      "name": "BornSaga",
      "accent": null,
      "icon": null,
@@ -536,7 +558,7 @@
       "web": "https://www.bornsaga.com/"
      },
      "status": {
-      "ios": null,
+      "ios": "registered",
       "android": null
      },
      "flags": [
@@ -559,6 +581,7 @@
    "products": [
     {
      "slug": "egerobot",
+     "bundle": "com.egerobot.appeg",
      "name": "EGEROBOT",
      "accent": null,
      "icon": null,
@@ -582,6 +605,7 @@
     },
     {
      "slug": "moberium",
+     "bundle": "com.egerobot.appmb",
      "name": "Moberium",
      "accent": null,
      "icon": null,
@@ -615,6 +639,7 @@
    "products": [
     {
      "slug": "panel-kapisi",
+     "bundle": "com.egerobot.panelkapisi",
      "name": "Panel Kapısı",
      "accent": null,
      "icon": null,
@@ -635,6 +660,7 @@
     },
     {
      "slug": "urmap",
+     "bundle": "com.egerobot.urmap",
      "name": "Urmap",
      "accent": null,
      "icon": null,
@@ -655,6 +681,7 @@
     },
     {
      "slug": "appqery",
+     "bundle": "com.egerobot.appqery",
      "name": "AppQery",
      "accent": null,
      "icon": null,
@@ -675,6 +702,7 @@
     },
     {
      "slug": "hastane-randevu",
+     "bundle": "com.egerobot.hastanerandevu",
      "name": "Hastane Randevu",
      "accent": null,
      "icon": null,
@@ -695,6 +723,7 @@
     },
     {
      "slug": "medya-bayik",
+     "bundle": "com.egerobot.medyabayik",
      "name": "Medya Bayık",
      "accent": null,
      "icon": null,
@@ -715,6 +744,7 @@
     },
     {
      "slug": "multifarm",
+     "bundle": "com.egerobot.multifarm",
      "name": "MultiFarm",
      "accent": null,
      "icon": null,
@@ -745,6 +775,7 @@
    "products": [
     {
      "slug": "ext-fispera-gib",
+     "bundle": null,
      "name": "Fispera GİB Portalları",
      "accent": "#7C1D2E",
      "icon": "fispera.svg",
@@ -772,6 +803,7 @@
     },
     {
      "slug": "ext-optifora-katip",
+     "bundle": null,
      "name": "Optifora İSG-KATİP Köprüsü",
      "accent": "#0E2A48",
      "icon": "optifora.svg",
@@ -802,6 +834,7 @@
     },
     {
      "slug": "ext-optifora-medula",
+     "bundle": null,
      "name": "Optifora MEDULA Köprüsü",
      "accent": "#0E2A48",
      "icon": "optifora.svg",
@@ -829,6 +862,7 @@
     },
     {
      "slug": "ext-orvisign",
+     "bundle": null,
      "name": "Orvisign",
      "accent": "#0083E7",
      "icon": "orvisign.svg",
@@ -866,13 +900,14 @@
    "products": [
     {
      "slug": "helper-orvisign",
+     "bundle": null,
      "name": "Orvisign Tarayıcı Yardımcısı",
      "accent": "#0083E7",
      "icon": "orvisign.svg",
      "slogan": {},
      "description": {},
      "links": {
-      "mac": "https://orvisign.com/download/Orvisign-13.0.6.pkg",
+      "mac": "https://orvisign.com/download/Orvisign-13.0.9.pkg",
       "windows": "https://apps.microsoft.com/detail/9P7PP83ZG7DR"
      },
      "status": {
@@ -891,6 +926,7 @@
     },
     {
      "slug": "helper-keedesk",
+     "bundle": null,
      "name": "KeeDesk",
      "accent": "#844D3E",
      "icon": "keedesk.svg",
@@ -929,6 +965,7 @@
    "products": [
     {
      "slug": "procshield",
+     "bundle": "com.egerobot.procshield",
      "name": "Procshield",
      "accent": "#1B2024",
      "icon": "procshield.svg",
@@ -957,6 +994,7 @@
     },
     {
      "slug": "auditective",
+     "bundle": "com.egerobot.auditective",
      "name": "Auditective",
      "accent": "#2B3150",
      "icon": "auditective.svg",
@@ -985,6 +1023,7 @@
     },
     {
      "slug": "prevenata",
+     "bundle": "com.egerobot.prevenata",
      "name": "Prevenata",
      "accent": "#002635",
      "icon": "prevenata.svg",
@@ -1013,6 +1052,7 @@
     },
     {
      "slug": "occumetry",
+     "bundle": "com.egerobot.occumetry",
      "name": "Occumetry",
      "accent": "#409BBE",
      "icon": "occumetry.svg",
@@ -1041,6 +1081,7 @@
     },
     {
      "slug": "regulide",
+     "bundle": "com.egerobot.regulide",
      "name": "Regulide",
      "accent": "#A35F00",
      "icon": "regulide.svg",
@@ -1069,6 +1110,7 @@
     },
     {
      "slug": "firstaidgo",
+     "bundle": "com.egerobot.firstaidgo",
      "name": "FirstAidGo",
      "accent": "#C62828",
      "icon": "firstaidgo.svg",
@@ -1097,6 +1139,7 @@
     },
     {
      "slug": "firemetry",
+     "bundle": "com.egerobot.firemetry",
      "name": "Firemetry",
      "accent": "#D71920",
      "icon": "firemetry.svg",
@@ -1125,6 +1168,7 @@
     },
     {
      "slug": "envometric",
+     "bundle": "com.egerobot.envometric",
      "name": "Envometric",
      "accent": "#0E3A53",
      "icon": "envometric.svg",
@@ -1153,6 +1197,7 @@
     },
     {
      "slug": "laborcope",
+     "bundle": "com.egerobot.laborcope",
      "name": "Laborcope",
      "accent": "#5E72AB",
      "icon": "laborcope.svg",
@@ -1181,6 +1226,7 @@
     },
     {
      "slug": "nomentra",
+     "bundle": "com.egerobot.nomentra",
      "name": "Nomentra",
      "accent": "#8F4D00",
      "icon": "nomentra.svg",
@@ -1211,6 +1257,7 @@
     },
     {
      "slug": "exposens",
+     "bundle": "com.egerobot.exposens",
      "name": "Exposens",
      "accent": "#292B2D",
      "icon": "exposens.svg",
@@ -1239,6 +1286,7 @@
     },
     {
      "slug": "meetgenda",
+     "bundle": "com.egerobot.meetgenda",
      "name": "Meetgenda",
      "accent": "#2B4468",
      "icon": "meetgenda.svg",
@@ -1269,6 +1317,7 @@
     },
     {
      "slug": "ergosight",
+     "bundle": "com.egerobot.ergosight",
      "name": "ergosight",
      "accent": "#555458",
      "icon": "ergosight.svg",
@@ -1297,6 +1346,7 @@
     },
     {
      "slug": "sdsbuddy",
+     "bundle": "com.egerobot.sdsbuddy",
      "name": "SDSBuddy",
      "accent": "#2F4858",
      "icon": "sdsbuddy.svg",
@@ -1309,11 +1359,13 @@
       "en": "Who is going to write the sixteen-section safety data sheet for this mixture, and which of these chemicals must not stand side by side?"
      },
      "links": {
+      "ios": "https://apps.apple.com/us/app/sdsbuddy-safety-data-sheets/id6821730082",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.sdsbuddy",
       "web": "https://moberium.com/apps/sdsbuddy/"
      },
      "status": {
-      "ios": "registered",
-      "android": "registered"
+      "ios": "live",
+      "android": "live"
      },
      "flags": [
       "ios",
@@ -1325,12 +1377,13 @@
     },
     {
      "slug": "examinal",
+     "bundle": "com.egerobot.examinal",
      "name": "Examinal",
      "accent": "#10787F",
      "icon": "examinal.svg",
      "slogan": {
       "tr": "Muayenenin baştan sona kaydı",
-      "en": "The whole visit, not a line"
+      "en": "The full record of every examination"
      },
      "description": {
       "tr": "Bu hastayı en son ne zaman gördüm, o gün ne yazdım ve hangi tetkiğin sonucunu hâlâ bekliyorum?",
@@ -1355,6 +1408,7 @@
     },
     {
      "slug": "pictomaker",
+     "bundle": "com.egerobot.pictomaker",
      "name": "Pictomaker",
      "accent": "#7E93A8",
      "icon": "pictomaker.svg",
@@ -1383,6 +1437,7 @@
     },
     {
      "slug": "evacuo",
+     "bundle": "com.egerobot.evacuo",
      "name": "Evacuo",
      "accent": "#12874A",
      "icon": "evacuo.svg",
@@ -1411,6 +1466,7 @@
     },
     {
      "slug": "forkmatic",
+     "bundle": "com.egerobot.forkmatic",
      "name": "Forkmatic",
      "accent": "#EA580C",
      "icon": "forkmatic.png",
@@ -1441,6 +1497,7 @@
     },
     {
      "slug": "riskorium",
+     "bundle": "com.egerobot.riskorium",
      "name": "Riskorium",
      "accent": "#40333F",
      "icon": "riskorium.svg",
@@ -1469,6 +1526,7 @@
     },
     {
      "slug": "safelector",
+     "bundle": "com.egerobot.safelector",
      "name": "Safelector",
      "accent": "#0F1203",
      "icon": "safelector.svg",
@@ -1497,6 +1555,7 @@
     },
     {
      "slug": "enginamatic",
+     "bundle": "com.egerobot.enginamatic",
      "name": "Enginamatic",
      "accent": "#0A6CFF",
      "icon": "enginamatic.png",
@@ -1527,6 +1586,7 @@
     },
     {
      "slug": "incidentigo",
+     "bundle": "com.egerobot.incidentigo",
      "name": "Incidentigo",
      "accent": "#9A6A34",
      "icon": "incidentigo.png",
@@ -1555,6 +1615,7 @@
     },
     {
      "slug": "emerguard",
+     "bundle": "com.egerobot.emerguard",
      "name": "Emerguard",
      "accent": "#45505A",
      "icon": "emerguard.svg",
@@ -1583,6 +1644,7 @@
     },
     {
      "slug": "inspectura",
+     "bundle": "com.egerobot.inspectura",
      "name": "Inspectura",
      "accent": "#1E3A66",
      "icon": "inspectura.svg",
@@ -1611,6 +1673,7 @@
     },
     {
      "slug": "exploscope",
+     "bundle": "com.egerobot.exploscope",
      "name": "Exploscope",
      "accent": "#33383D",
      "icon": "exploscope.png",
@@ -1639,6 +1702,7 @@
     },
     {
      "slug": "presurmatic",
+     "bundle": "com.egerobot.presurmatic",
      "name": "Presurmatic",
      "accent": "#FCBE00",
      "icon": "presurmatic.svg",
@@ -1667,6 +1731,7 @@
     },
     {
      "slug": "cranmatic",
+     "bundle": "com.egerobot.cranmatic",
      "name": "Cranmatic",
      "accent": "#A60A00",
      "icon": "cranmatic.svg",
@@ -1705,6 +1770,7 @@
    "products": [
     {
      "slug": "watergrind",
+     "bundle": "com.egerobot.watergrind",
      "name": "Water Grind",
      "accent": "#0B7FA8",
      "icon": "watergrind.png",
@@ -1734,6 +1800,7 @@
     },
     {
      "slug": "caffeinepulse",
+     "bundle": "com.egerobot.caffeinepulse",
      "name": "Caffeine Pulse",
      "accent": "#C2410C",
      "icon": "caffeinepulse.png",
@@ -1764,6 +1831,7 @@
     },
     {
      "slug": "okeboard",
+     "bundle": "com.egerobot.okeboard",
      "name": "Okeboard",
      "accent": "#0F4C5C",
      "icon": "okeboard.svg",
@@ -1776,11 +1844,13 @@
       "en": "Who is ahead after this hand, how far is the leader from the finish, and who has won most often at this table?"
      },
      "links": {
+      "ios": "https://apps.apple.com/us/app/okeboard-okey-scorekeeper/id6828017332",
+      "android": "https://play.google.com/store/apps/details?id=com.egerobot.okeboard",
       "web": "https://moberium.com/apps/okeboard/"
      },
      "status": {
-      "ios": "registered",
-      "android": "registered"
+      "ios": "live",
+      "android": "live"
      },
      "flags": [
       "ios",
@@ -1792,6 +1862,7 @@
     },
     {
      "slug": "pronezza",
+     "bundle": "com.egerobot.pronezza",
      "name": "Pronezza",
      "accent": "#B45309",
      "icon": "pronezza.svg",
@@ -1820,6 +1891,7 @@
     },
     {
      "slug": "finarit",
+     "bundle": "com.egerobot.finarit",
      "name": "Finarit",
      "accent": "#0E7A5F",
      "icon": "finarit.png",
@@ -1848,6 +1920,7 @@
     },
     {
      "slug": "sugoza",
+     "bundle": "com.egerobot.sugoza",
      "name": "Sugoza",
      "accent": "#A61E5D",
      "icon": "sugoza.png",
@@ -1876,6 +1949,7 @@
     },
     {
      "slug": "irisrest",
+     "bundle": "com.egerobot.irisrest",
      "name": "IrisRest",
      "accent": "#383AA0",
      "icon": "irisrest.png",
